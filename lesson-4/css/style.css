@@ -1,0 +1,59 @@
+* {
+	box-sizing: border-box;
+}
+
+.form {
+	border: 1px solid rgb(0, 0, 0);
+	border-radius: 7px;
+	max-width: 270px;
+	font-family: sans-serif;
+	padding: 15px;
+	background-color: rgb(235, 235, 235);
+}
+
+.personal-data {
+	border: none;
+	padding: 0;
+	margin: 0;
+}
+
+.data-title {
+	font-weight: 700;
+	padding: 0;
+	margin-bottom: 10px;
+}
+
+.label {
+	display: block;
+	margin-bottom: 6px;
+	max-width: 200px;
+}
+
+.rools {
+	font-size: 12px;
+}
+
+.input,
+.massage {
+	border: 1px solid rgb(61, 61, 61);
+	border-radius: 4px;
+	min-width: 200px;
+	padding: 2px 7px;
+	background-color: rgb(255, 255, 255);
+}
+
+.massage {
+	font-family: Arial, Helvetica, sans-serif;
+	resize: vertical;
+	max-height: 150px;
+	padding-bottom: 20px;
+}
+
+.button {
+	margin-top: 8px;
+	border: 0 solid black;
+	color: white;
+	background-color: rgb(255, 0, 60);
+	border-radius: 7px;
+	padding: 5px;
+}

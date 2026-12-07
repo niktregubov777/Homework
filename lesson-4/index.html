@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Форма для заполнения</title>
+		<link rel="stylesheet" href="./css/style.css" />
+	</head>
+	<body>
+		<form class="form">
+			<fieldset class="personal-data">
+				<legend class="data-title">Ваши личные данные</legend>
+				<label class="label">
+					Ваше имя
+					<input
+						class="input"
+						type="text"
+						name="name"
+						placeholder="Имя"
+						required
+					/>
+				</label>
+				<label class="label">
+					Ваш возраст
+					<input
+						class="input"
+						type="number"
+						name="age"
+						placeholder="Возраст"
+						required
+					/>
+				</label>
+				<label class="label">
+					Ваш номер телефона
+					<input
+						class="input"
+						type="tel"
+						name="phone"
+						placeholder="Номер телефона"
+						inputmode="numeric"
+						required
+					/>
+				</label>
+				<label class="label">
+					Ваша почта
+					<input
+						class="input"
+						type="email"
+						name="email"
+						placeholder="Почта"
+						inputmode="email"
+						required
+					/>
+				</label>
+			</fieldset>
+			<fieldset class="personal-data">
+				<label class="label">
+					Сообщение
+					<textarea
+						class="massage"
+						name="massage"
+						placeholder="Ваше сообщение"
+						required
+					></textarea>
+				</label>
+				<label>
+					<input type="checkbox" required />
+					<span class="rools">Я принимаю правила</span>
+				</label>
+			</fieldset>
+			<button class="button">Отправить</button>
+		</form>
+	</body>
+</html>
